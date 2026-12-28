@@ -1,0 +1,8 @@
+id: dac-test-002
+name: TEST Encoded PowerShell
+description: Pipeline test
+severity: Low
+expirationMode: Permanent
+queryType: events
+s1ql: 'event.type = "Process Creation" AND tgt.process.name = "powershell.exe" AND tgt.process.cmdline contains "-EncodedCommand"'
+status: Active
