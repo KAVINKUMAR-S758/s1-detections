@@ -3,7 +3,7 @@ tokenSecret: DAC_API_TOKEN_DEV
 
 targets:
   site-rules:
-    scopeId: "PUT_TEST_SITE_ID"
+    scopeId: "1234567890123456789"
     scopeLevel: site
 
 deploy:
