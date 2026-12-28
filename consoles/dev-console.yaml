@@ -1,18 +1,11 @@
-mgmtUri: https://<place-holder>.sentinelone.net
+mgmtUri: https://apso1-1003.sentinelone.net
 tokenSecret: DAC_API_TOKEN_DEV
 
 targets:
   site-rules:
-    scopeId: "<place-holder>"
+    scopeId: "PUT_TEST_SITE_ID"
     scopeLevel: site
-  account-rules:
-    scopeId: "<place-holder>"
-    scopeLevel: account
 
 deploy:
   site-rules:
     - "events/*.yaml"
-    - "correlation/*.yaml"
-    - "scheduled/*.yaml"
-  account-rules:
-    - "shared/*.yaml"
